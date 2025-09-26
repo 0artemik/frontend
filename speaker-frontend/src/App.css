@@ -1,0 +1,108 @@
+/* App.css */
+.app-container {
+  min-height: 100vh;
+  background-color: #1a1a1a;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #ff2d55;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.card {
+  background-color: #2a2a2a;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+  margin-bottom: 1.5rem;
+  width: 100%;
+  max-width: 400px;
+}
+
+.card-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.card-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.file-input {
+  margin-bottom: 1rem;
+  color: #ffffff;
+}
+
+.main-button {
+  background-color: #ff2d55;
+  color: #ffffff;
+  font-weight: bold;
+  padding: 0.75rem 1.5rem;
+  border-radius: 25px;
+  border: none;
+  cursor: pointer;
+  font-size: 1.125rem;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.main-button:hover {
+  background-color: #e62b50;
+  transform: scale(1.05);
+}
+
+.secondary-button {
+  background-color: #ff2d55;
+  color: #ffffff;
+  font-weight: bold;
+  padding: 0.5rem 1rem;
+  border-radius: 25px;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.secondary-button:hover {
+  background-color: #e62b50;
+  transform: scale(1.05);
+}
+
+.text-input {
+  padding: 0.5rem;
+  border-radius: 5px;
+  border: 1px solid #444;
+  background-color: #333;
+  color: #ffffff;
+  margin-bottom: 1rem;
+  width: 100%;
+  max-width: 250px;
+}
+
+.status-message,
+.task-id {
+  margin-top: 1rem;
+  text-align: center;
+}
+
+.status-display {
+  margin-top: 1rem;
+  text-align: center;
+}
+
+.status-value {
+  font-size: 1.125rem;
+  font-weight: bold;
+}
